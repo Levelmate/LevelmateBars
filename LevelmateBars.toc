@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Levelmate Bars
+## Notes: Player, target, pet and enemy bars in five looks - pick one on first start or build your own. Part of the Levelmate family.
+## Notes-deDE: Spieler-, Ziel-, Begleiter- und Gegnerleisten in fünf Designs - beim ersten Start auswählen oder selbst gestalten. Teil der Levelmate-Familie.
+## Author: Chris
+## Version: 0.2.0
+## IconTexture: Interface\AddOns\LevelmateBars\Media\Logo
+## OptionalDeps: Levelmate
+## SavedVariables: LevelmateBars_DB
+
+Locale.lua
+Core.lua
+Styles.lua
+Custom.lua
+Frames.lua
+Plates.lua
+Picker.lua
+Options.lua
+Minimap.lua

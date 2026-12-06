@@ -1,0 +1,11 @@
+Levelmate Bars 0.2.0
+- First public release
+- Five designs: Clean & flat, Segmented, Rings, Levelmate Gold, Classic
+- First-start picker to choose your look in one click
+- Custom editor: templates, bar sizes, surfaces, colours, texts - live preview
+- "My looks": save up to six designs, share them as a code
+- Enemy nameplates in your look or their own style (incl. new Compact style)
+- Experience bar with rested bonus; option to hide Blizzard's bar
+- Your DoTs stay visible under the target frame
+- Right-click menu and Edit Mode support to move the bars
+- English and German
